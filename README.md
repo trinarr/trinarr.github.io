@@ -1,4 +1,4 @@
-# Сайт разработчика Hangman 2.0
+# Сайт разработчика Word Trials
 
 Адрес сайта: https://trinarr.github.io/
 
